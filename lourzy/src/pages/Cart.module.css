@@ -1,0 +1,51 @@
+.page { flex: 1; padding: 40px 0 80px; }
+.inner { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+.header { display: flex; align-items: baseline; gap: 16px; margin-bottom: 32px; }
+.title { font-family: var(--font-display); font-size: 40px; letter-spacing: 1px; color: var(--white); }
+.grid { display: grid; grid-template-columns: 1fr 360px; gap: 32px; align-items: start; }
+
+.items { display: flex; flex-direction: column; gap: 16px; }
+.item {
+  display: flex; align-items: center; gap: 16px;
+  background: var(--black2); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 16px;
+}
+.itemImage {
+  width: 72px; height: 88px; background: var(--black3);
+  border-radius: var(--radius); flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+}
+.itemInfo { flex: 1; min-width: 0; }
+.itemName { font-size: 14px; color: var(--white); font-weight: 500; }
+.itemMeta { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
+.itemQty { display: flex; align-items: center; gap: 10px; }
+.qtyBtn {
+  width: 28px; height: 28px; border: 1px solid var(--border);
+  border-radius: var(--radius); display: flex; align-items: center;
+  justify-content: center; color: var(--mid); transition: all var(--transition);
+}
+.qtyBtn:hover { border-color: var(--border2); color: var(--white); }
+.qtyVal { font-size: 14px; font-family: var(--font-mono); color: var(--white); min-width: 20px; text-align: center; }
+.itemPrice { font-size: 15px; font-family: var(--font-mono); color: var(--white); min-width: 90px; text-align: right; }
+.removeBtn { color: var(--muted); padding: 6px; transition: color var(--transition); }
+.removeBtn:hover { color: var(--danger); }
+
+.summaryTitle { font-family: var(--font-display); font-size: 22px; letter-spacing: 1px; color: var(--white); margin-bottom: 20px; }
+.summaryRows { display: flex; flex-direction: column; gap: 12px; }
+.summaryRow { display: flex; justify-content: space-between; font-size: 14px; color: var(--mid); }
+.freeShippingNote { font-size: 11px; color: var(--muted); background: var(--black3); padding: 8px 10px; border-radius: var(--radius); }
+.divider { height: 1px; background: var(--border); margin: 16px 0; }
+.total { font-size: 16px; font-weight: 500; color: var(--white); }
+.disclaimer { font-size: 11px; color: var(--muted); margin-top: 12px; line-height: 1.6; text-align: center; }
+.disclaimer a { color: var(--mid); text-decoration: underline; }
+
+.empty {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  min-height: 60vh; gap: 12px; text-align: center;
+}
+.emptyTitle { font-family: var(--font-display); font-size: 32px; letter-spacing: 1px; color: var(--white); }
+
+@media (max-width: 768px) {
+  .grid { grid-template-columns: 1fr; }
+  .item { flex-wrap: wrap; }
+}
